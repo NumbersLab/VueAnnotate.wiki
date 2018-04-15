@@ -18,7 +18,7 @@ Become :
 ```ts
 @VueClass()  
 export default class ClassName extends Vue {  
-  //Variable used in View + Init
+
   @VueVar(true)  
   bool: boolean;  
       
@@ -31,8 +31,7 @@ export default class ClassName extends Vue {
   constructor(container: string, vueDataConstructor: any = null) {  
     super(vueDataConstructor);
   }
-    	
-  //Function	  
+    	  
   foo() {  
     return true;  
   }
