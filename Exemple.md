@@ -1,17 +1,16 @@
 # Exemple 
 ```js
-$(document).ready(function(){
-  var ClassName = new Vue({
-    el: '#id',
-    data: {
-    bool: 'true',
-    s: 'Hello World',
-    obj: {country: 'France', population: 66000000}
+var ClassName = new Vue({
+  el: '#id',
+  data: {
+  bool: 'true',
+  s: 'Hello World',
+  obj: {country: 'France', population: 66000000}
+}
+methods:{
+  foo:function () {
+    return true;
   }
-  methods:{
-    foo:function () {
-      return true;
-    }
 }
 ```
 Become :
